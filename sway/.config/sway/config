@@ -340,3 +340,27 @@ bindsym $mod+Mod1+Shift+7 move container to workspace number 17
 bindsym $mod+Mod1+Shift+8 move container to workspace number 18
 bindsym $mod+Mod1+Shift+9 move container to workspace number 19
 bindsym $mod+Mod1+Shift+0 move container to workspace number 20
+
+# Workspaces 21-30 ($mod+Ctrl)
+# Switch to a workspace (1->21, 2->22, ... 0->30)
+bindsym $mod+Ctrl+1 workspace number 21
+bindsym $mod+Ctrl+2 workspace number 22
+bindsym $mod+Ctrl+3 workspace number 23
+bindsym $mod+Ctrl+4 workspace number 24
+bindsym $mod+Ctrl+5 workspace number 25
+bindsym $mod+Ctrl+6 workspace number 26
+bindsym $mod+Ctrl+7 workspace number 27
+bindsym $mod+Ctrl+8 workspace number 28
+bindsym $mod+Ctrl+9 workspace number 29
+bindsym $mod+Ctrl+0 workspace number 30
+# Throw the focused window to a workspace (does not follow it)
+bindsym $mod+Ctrl+Shift+1 move container to workspace number 21
+bindsym $mod+Ctrl+Shift+2 move container to workspace number 22
+bindsym $mod+Ctrl+Shift+3 move container to workspace number 23
+bindsym $mod+Ctrl+Shift+4 move container to workspace number 24
+bindsym $mod+Ctrl+Shift+5 move container to workspace number 25
+bindsym $mod+Ctrl+Shift+6 move container to workspace number 26
+bindsym $mod+Ctrl+Shift+7 move container to workspace number 27
+bindsym $mod+Ctrl+Shift+8 move container to workspace number 28
+bindsym $mod+Ctrl+Shift+9 move container to workspace number 29
+bindsym $mod+Ctrl+Shift+0 move container to workspace number 30

@@ -129,7 +129,7 @@
 
     "sway/workspaces": {
         "all-outputs": false,
-        "disable-scroll": true,
+        "disable-scroll": false,
         "format": "{name}"
     },
 

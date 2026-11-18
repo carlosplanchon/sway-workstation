@@ -21,7 +21,7 @@ no paths to edit by hand.
 - **Stow-managed dotfiles**: each package mirrors `$HOME`, so deploying is just symlinks. Reversible, and every change shows up in Git.
 - **Machine facts are detected, not hardcoded**: the CPU temperature sensor path is auto-detected per machine and rendered into a generated fragment kept out of the repo.
 - **Keyboard-first Sway**: home-row navigation, plus binds for screenshots, volume, brightness, lock, and notifications.
-- **Two-layer workspaces**: 1-10 on `$mod`, 11-20 on `$mod`+Alt.
+- **Three-layer workspaces**: 1-10 on `$mod`, 11-20 on `$mod`+Alt, 21-30 on `$mod`+Ctrl.
 - **Reproducible from scratch**: `packages.txt` and an idempotent `bootstrap.sh` (detect, stow, reload), with no hidden manual steps.
 
 ## Keybindings
@@ -44,10 +44,12 @@ kill, `$mod`+`h`/`j`/`k`/`l` focus, `$mod+r` resize, `$mod+Shift+c` reload) see
 | `$mod+o` / `$mod+p` | Notifications: restore last / dismiss all |
 | `$mod+1`…`0` | Workspaces 1-10 |
 | `$mod+Alt+1`…`0` | Workspaces 11-20 |
+| `$mod+Ctrl+1`…`0` | Workspaces 21-30 |
 | `$mod+Shift+`(number) | Move focused window to that workspace |
 | `$mod+Tab` | Toggle last-used workspace |
 | `$mod+Ctrl+h` / `$mod+Ctrl+l` | Previous / next workspace on this output |
 | `$mod`+scroll | Cycle workspaces on this output |
+| Scroll over the bar's workspace numbers | Cycle workspaces on this output |
 
 Volume, brightness, and mute also work on the physical `XF86` media keys,
 including on the lock screen.
